@@ -77,7 +77,7 @@ for outcome in migrate(MyFleet(), adapters, old_base="v1", new_base="v2"):
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
   C[Copy<br/>0 steps] --> G1{{Gate}}
   G1 -->|fails| R[Refresh<br/>30 steps from the old adapter]
   R --> G2{{Gate}}
