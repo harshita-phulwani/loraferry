@@ -1,0 +1,924 @@
+{
+ "margin": 0.03,
+ "tenants": 48,
+ "summary": {
+  "A": {
+   "copy": {
+    "tenants_worse": 10,
+    "largest_drop": 0.0675,
+    "mean_accuracy": 0.9541249999999999,
+    "training_steps": 0
+   },
+   "retrain": {
+    "tenants_worse": 4,
+    "largest_drop": 0.0605,
+    "mean_accuracy": 0.9668541666666665,
+    "training_steps": 9600
+   },
+   "loraferry": {
+    "tenants_worse": 0,
+    "largest_drop": 0.026499999999999968,
+    "mean_accuracy": 0.9658645833333334,
+    "training_steps": 1880,
+    "ways": {
+     "copy": 32,
+     "refresh": 9,
+     "retrain": 0,
+     "hold": 7
+    }
+   }
+  },
+  "B": {
+   "copy": {
+    "tenants_worse": 48,
+    "largest_drop": 0.71,
+    "mean_accuracy": 0.4386249999999998,
+    "training_steps": 0
+   },
+   "retrain": {
+    "tenants_worse": 10,
+    "largest_drop": 0.2025,
+    "mean_accuracy": 0.949375,
+    "training_steps": 9600
+   },
+   "loraferry": {
+    "tenants_worse": 0,
+    "largest_drop": 0.007000000000000006,
+    "mean_accuracy": 0.9731875,
+    "training_steps": 11040,
+    "ways": {
+     "copy": 0,
+     "refresh": 0,
+     "retrain": 35,
+     "hold": 13
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "tenant": "topic-00",
+   "old": 0.9365,
+   "A": {
+    "copy": 0.91,
+    "retrain": 0.9425,
+    "loraferry": 0.91,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.242,
+    "retrain": 0.812,
+    "loraferry": 0.9365,
+    "how": "hold",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "mood-01",
+   "old": 1.0,
+   "A": {
+    "copy": 1.0,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.493,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "urgent-02",
+   "old": 1.0,
+   "A": {
+    "copy": 0.9995,
+    "retrain": 1.0,
+    "loraferry": 0.9995,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.6435,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "topic-03",
+   "old": 0.982,
+   "A": {
+    "copy": 0.9355,
+    "retrain": 0.9775,
+    "loraferry": 0.981,
+    "how": "refresh",
+    "steps": 30
+   },
+   "B": {
+    "copy": 0.318,
+    "retrain": 0.953,
+    "loraferry": 0.982,
+    "how": "hold",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "mood-04",
+   "old": 1.0,
+   "A": {
+    "copy": 0.9605,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "refresh",
+    "steps": 30
+   },
+   "B": {
+    "copy": 0.507,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "urgent-05",
+   "old": 1.0,
+   "A": {
+    "copy": 0.9995,
+    "retrain": 1.0,
+    "loraferry": 0.9995,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.656,
+    "retrain": 0.999,
+    "loraferry": 0.999,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "topic-06",
+   "old": 0.9195,
+   "A": {
+    "copy": 0.884,
+    "retrain": 0.8875,
+    "loraferry": 0.9195,
+    "how": "hold",
+    "steps": 230
+   },
+   "B": {
+    "copy": 0.2505,
+    "retrain": 0.8845,
+    "loraferry": 0.9195,
+    "how": "hold",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "mood-07",
+   "old": 1.0,
+   "A": {
+    "copy": 0.996,
+    "retrain": 1.0,
+    "loraferry": 0.996,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.5085,
+    "retrain": 0.9995,
+    "loraferry": 0.9995,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "urgent-08",
+   "old": 1.0,
+   "A": {
+    "copy": 1.0,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.6475,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "topic-09",
+   "old": 0.7445,
+   "A": {
+    "copy": 0.696,
+    "retrain": 0.889,
+    "loraferry": 0.7695,
+    "how": "refresh",
+    "steps": 30
+   },
+   "B": {
+    "copy": 0.4905,
+    "retrain": 0.9585,
+    "loraferry": 0.9585,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "mood-10",
+   "old": 1.0,
+   "A": {
+    "copy": 0.997,
+    "retrain": 1.0,
+    "loraferry": 0.997,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.4905,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "urgent-11",
+   "old": 0.9995,
+   "A": {
+    "copy": 1.0,
+    "retrain": 0.9995,
+    "loraferry": 1.0,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.3665,
+    "retrain": 0.999,
+    "loraferry": 0.999,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "topic-12",
+   "old": 0.84,
+   "A": {
+    "copy": 0.7995,
+    "retrain": 0.8175,
+    "loraferry": 0.84,
+    "how": "hold",
+    "steps": 230
+   },
+   "B": {
+    "copy": 0.173,
+    "retrain": 0.7345,
+    "loraferry": 0.84,
+    "how": "hold",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "mood-13",
+   "old": 0.996,
+   "A": {
+    "copy": 0.9925,
+    "retrain": 1.0,
+    "loraferry": 0.9925,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.5095,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "urgent-14",
+   "old": 1.0,
+   "A": {
+    "copy": 0.9845,
+    "retrain": 1.0,
+    "loraferry": 0.9845,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.3735,
+    "retrain": 0.9995,
+    "loraferry": 0.9995,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "topic-15",
+   "old": 0.947,
+   "A": {
+    "copy": 0.927,
+    "retrain": 0.9155,
+    "loraferry": 0.927,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.317,
+    "retrain": 0.931,
+    "loraferry": 0.947,
+    "how": "hold",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "mood-16",
+   "old": 1.0,
+   "A": {
+    "copy": 1.0,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.5055,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "urgent-17",
+   "old": 0.9995,
+   "A": {
+    "copy": 0.9905,
+    "retrain": 0.9985,
+    "loraferry": 0.9905,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.3415,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "topic-18",
+   "old": 0.997,
+   "A": {
+    "copy": 0.9855,
+    "retrain": 0.982,
+    "loraferry": 0.9855,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.489,
+    "retrain": 0.9925,
+    "loraferry": 0.9925,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "mood-19",
+   "old": 1.0,
+   "A": {
+    "copy": 0.999,
+    "retrain": 1.0,
+    "loraferry": 0.999,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.502,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "urgent-20",
+   "old": 1.0,
+   "A": {
+    "copy": 1.0,
+    "retrain": 0.998,
+    "loraferry": 1.0,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.348,
+    "retrain": 0.993,
+    "loraferry": 0.993,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "topic-21",
+   "old": 0.999,
+   "A": {
+    "copy": 0.997,
+    "retrain": 1.0,
+    "loraferry": 0.997,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.5535,
+    "retrain": 0.9675,
+    "loraferry": 0.999,
+    "how": "hold",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "mood-22",
+   "old": 1.0,
+   "A": {
+    "copy": 0.9945,
+    "retrain": 0.9965,
+    "loraferry": 0.9945,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.4835,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "urgent-23",
+   "old": 1.0,
+   "A": {
+    "copy": 0.998,
+    "retrain": 0.997,
+    "loraferry": 0.998,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.356,
+    "retrain": 0.997,
+    "loraferry": 0.997,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "topic-24",
+   "old": 0.8385,
+   "A": {
+    "copy": 0.8005,
+    "retrain": 0.823,
+    "loraferry": 0.8385,
+    "how": "hold",
+    "steps": 230
+   },
+   "B": {
+    "copy": 0.254,
+    "retrain": 0.7905,
+    "loraferry": 0.8385,
+    "how": "hold",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "mood-25",
+   "old": 1.0,
+   "A": {
+    "copy": 0.992,
+    "retrain": 1.0,
+    "loraferry": 0.992,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.504,
+    "retrain": 0.9995,
+    "loraferry": 0.9995,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "urgent-26",
+   "old": 1.0,
+   "A": {
+    "copy": 1.0,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.6505,
+    "retrain": 0.9985,
+    "loraferry": 0.9985,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "topic-27",
+   "old": 0.846,
+   "A": {
+    "copy": 0.8035,
+    "retrain": 0.83,
+    "loraferry": 0.846,
+    "how": "hold",
+    "steps": 230
+   },
+   "B": {
+    "copy": 0.1725,
+    "retrain": 0.7085,
+    "loraferry": 0.846,
+    "how": "hold",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "mood-28",
+   "old": 1.0,
+   "A": {
+    "copy": 0.9765,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "refresh",
+    "steps": 30
+   },
+   "B": {
+    "copy": 0.4945,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "urgent-29",
+   "old": 1.0,
+   "A": {
+    "copy": 0.9575,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "refresh",
+    "steps": 30
+   },
+   "B": {
+    "copy": 0.659,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "topic-30",
+   "old": 0.9165,
+   "A": {
+    "copy": 0.907,
+    "retrain": 0.856,
+    "loraferry": 0.9165,
+    "how": "hold",
+    "steps": 230
+   },
+   "B": {
+    "copy": 0.263,
+    "retrain": 0.7615,
+    "loraferry": 0.9165,
+    "how": "hold",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "mood-31",
+   "old": 1.0,
+   "A": {
+    "copy": 1.0,
+    "retrain": 0.9995,
+    "loraferry": 1.0,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.5085,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "urgent-32",
+   "old": 0.991,
+   "A": {
+    "copy": 0.983,
+    "retrain": 0.999,
+    "loraferry": 0.983,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.359,
+    "retrain": 0.9995,
+    "loraferry": 0.9995,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "topic-33",
+   "old": 0.8665,
+   "A": {
+    "copy": 0.8445,
+    "retrain": 0.8535,
+    "loraferry": 0.8675,
+    "how": "refresh",
+    "steps": 30
+   },
+   "B": {
+    "copy": 0.197,
+    "retrain": 0.664,
+    "loraferry": 0.8665,
+    "how": "hold",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "mood-34",
+   "old": 1.0,
+   "A": {
+    "copy": 0.9995,
+    "retrain": 1.0,
+    "loraferry": 0.9995,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.488,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "urgent-35",
+   "old": 1.0,
+   "A": {
+    "copy": 1.0,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.6575,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "topic-36",
+   "old": 0.9745,
+   "A": {
+    "copy": 0.9445,
+    "retrain": 0.9565,
+    "loraferry": 0.9745,
+    "how": "hold",
+    "steps": 230
+   },
+   "B": {
+    "copy": 0.3275,
+    "retrain": 0.9465,
+    "loraferry": 0.9745,
+    "how": "hold",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "mood-37",
+   "old": 1.0,
+   "A": {
+    "copy": 1.0,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.5,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "urgent-38",
+   "old": 1.0,
+   "A": {
+    "copy": 0.9325,
+    "retrain": 1.0,
+    "loraferry": 0.991,
+    "how": "refresh",
+    "steps": 30
+   },
+   "B": {
+    "copy": 0.657,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "topic-39",
+   "old": 0.997,
+   "A": {
+    "copy": 0.973,
+    "retrain": 0.997,
+    "loraferry": 0.992,
+    "how": "refresh",
+    "steps": 30
+   },
+   "B": {
+    "copy": 0.4715,
+    "retrain": 0.994,
+    "loraferry": 0.994,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "mood-40",
+   "old": 1.0,
+   "A": {
+    "copy": 0.9955,
+    "retrain": 1.0,
+    "loraferry": 0.9955,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.493,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "urgent-41",
+   "old": 0.9995,
+   "A": {
+    "copy": 1.0,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.441,
+    "retrain": 0.9935,
+    "loraferry": 0.9935,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "topic-42",
+   "old": 0.825,
+   "A": {
+    "copy": 0.7995,
+    "retrain": 0.8505,
+    "loraferry": 0.818,
+    "how": "refresh",
+    "steps": 30
+   },
+   "B": {
+    "copy": 0.192,
+    "retrain": 0.7515,
+    "loraferry": 0.825,
+    "how": "hold",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "mood-43",
+   "old": 1.0,
+   "A": {
+    "copy": 0.9985,
+    "retrain": 1.0,
+    "loraferry": 0.9985,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.5165,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "urgent-44",
+   "old": 1.0,
+   "A": {
+    "copy": 0.99,
+    "retrain": 1.0,
+    "loraferry": 0.99,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.3535,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "topic-45",
+   "old": 0.899,
+   "A": {
+    "copy": 0.875,
+    "retrain": 0.843,
+    "loraferry": 0.899,
+    "how": "hold",
+    "steps": 230
+   },
+   "B": {
+    "copy": 0.189,
+    "retrain": 0.742,
+    "loraferry": 0.899,
+    "how": "hold",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "mood-46",
+   "old": 1.0,
+   "A": {
+    "copy": 1.0,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.493,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  },
+  {
+   "tenant": "urgent-47",
+   "old": 0.9965,
+   "A": {
+    "copy": 0.9795,
+    "retrain": 1.0,
+    "loraferry": 0.9795,
+    "how": "copy",
+    "steps": 0
+   },
+   "B": {
+    "copy": 0.647,
+    "retrain": 1.0,
+    "loraferry": 1.0,
+    "how": "retrain",
+    "steps": 230
+   }
+  }
+ ]
+}
