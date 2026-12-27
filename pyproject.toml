@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loraferry"
+version = "0.1.0"
+description = "Moves a fleet of LoRA adapters to a new base model at the lowest training cost, with a quality gate, canaries and rollback for every tenant."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Harshita Phulwani" }]
+keywords = ["lora", "mlops", "llmops", "peft", "canary-release"]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+hf = ["torch>=2.2", "transformers>=4.56", "peft>=0.12"]
+
+[project.scripts]
+loraferry = "loraferry.cli:main"
+
+[project.urls]
+Repository = "https://github.com/harshita-phulwani/loraferry"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
